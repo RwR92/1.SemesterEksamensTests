@@ -1,0 +1,14 @@
+Spørgsmål nr:1 grade:C
+Spørgsmål nr:2 grade:D
+Spørgsmål nr:3 grade:E
+Spørgsmål nr:4 grade:A
+Spørgsmål nr:5 grade:E
+Spørgsmål nr:6 grade:F
+Spørgsmål nr:7 grade:C
+Spørgsmål nr:8 grade:D
+Spørgsmål nr:9 grade:F
+Spørgsmål nr:10 grade:F
+Spørgsmål nr:11 grade:D
+Spørgsmål nr:12 grade:E
+Spørgsmål nr:13 grade:A
+Spørgsmål nr:14 grade:E
